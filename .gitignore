@@ -1,0 +1,16 @@
+# Build + local outputs (never committed)
+out/
+out1/
+out2/
+node_modules/
+*.log
+.DS_Store
+
+# Planning material: the build plan lives in this directory but is NOT part
+# of the entry and must stay untracked.
+PLAN.md
+
+# Secrets and environment (never committed)
+.env
+.env.*
+!.env.example
